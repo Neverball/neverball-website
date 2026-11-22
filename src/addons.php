@@ -2,7 +2,7 @@
 defined('IN_APP') || exit;
 
 $title = "Submit an Addon | Neverball";
-$description = "Validate and submit custom Neverball level sets for inclusion in the in-game downloads.";
+$description = "Validate and submit your Neverball level sets for inclusion in the game.";
 include("includes/header.php");
 
 $addonUrl = ADDON_SERVICE_URL;
@@ -11,7 +11,7 @@ $iframeSrc = $addonUrl . '/?embed=1';
 
 <main id="main">
 	<div id="contents">
-		<h2>Submit an Addon</h2>
+		<h2>Submit Your Levels</h2>
 		<iframe
 			id="addon-tool-iframe"
 			src="<?php echo htmlspecialchars($iframeSrc, ENT_QUOTES, 'UTF-8'); ?>"
