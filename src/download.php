@@ -22,6 +22,7 @@ include("includes/header.php");
 		</dl>
 		<h2>Custom Levels</h2>
 		<p>If you are looking for additional content for either Neverball or Neverputt, be sure to visit the <a href="http://neverforum.com">Discussion Forum</a> to find custom levels as well as other content created by community members.</p>
+		<p>Created your own level set? Use the <a href="/addons">Addon Tool</a> to validate it in your browser and submit it for inclusion in the in-game downloads.</p>
 	</div>
 </main>
 

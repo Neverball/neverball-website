@@ -12,6 +12,7 @@ unset($_GET['route']);
 $routes = [
     '' => CONTROLLER_DIR . '/home.php',
     'download' => CONTROLLER_DIR . '/download.php',
+    'addons' => CONTROLLER_DIR . '/addons.php',
     'credits' => CONTROLLER_DIR . '/contributors.php',
     'release' => CONTROLLER_DIR . '/release.php',
     'screenshots' => CONTROLLER_DIR . '/screenshots.php',
