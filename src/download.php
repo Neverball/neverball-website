@@ -24,6 +24,16 @@ include("includes/header.php");
 			$stableDate = !empty($stableRelease['published_at']) ? date('F j, Y', strtotime($stableRelease['published_at'])) : '';
 			$stableNotesUrl = $releasesApi->getNotesUrl($stableRelease, $blog);
 			$stableGroups = $releasesApi->classifyAssets($stableRelease);
+			$stableGroups['Other'][] = [
+				'name' => 'linux-flathub',
+				'url' => '',
+				'note' => 'The easiest way to get Neverball on most Linux distros is to install the Flatpak:<br><a href="https://flathub.org/apps/org.neverball.Neverball" target="_blank" rel="noopener"><img width="120" alt="Get it on Flathub" src="https://flathub.org/api/badge?svg&locale=en" style="margin-top: 0.5rem;"></a>',
+			];
+			$stableGroups['Other'][] = [
+				'name' => 'nuncabola',
+				'url' => '',
+				'note' => 'You can also try <a href="https://uppgarn.com/nuncabola/" title="Nuncabola" target="_blank" rel="noopener">Nuncabola</a>, a faithful Java-based reimplementation of Neverball.',
+			];
 		?>
 		<p>
 			Neverball and Neverputt are available for download here.<br>

@@ -293,7 +293,7 @@ class Releases
                     'name' => 'macos-note',
                     'url' => '',
                     'platform' => 'macOS',
-                    'note' => 'Neverball 1.6.0 is currently not available on macOS. Give <a href="https://uppgarn.com/nuncabola/" title="Nuncabola">Nuncabola</a> a try!',
+                    'note' => 'Neverball 1.6.0 is currently not available on macOS. Give the <a href="https://play.neverball.org" target="_blank" rel="noopener">web version</a> a try!',
                 ],
                 [
                     'name' => 'neverball-1.6.0.tar.gz',
