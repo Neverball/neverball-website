@@ -32,7 +32,7 @@ include("includes/header.php");
 			$stableGroups['Other'][] = [
 				'name' => 'nuncabola',
 				'url' => '',
-				'note' => 'You can also try <a href="https://uppgarn.com/nuncabola/" title="Nuncabola" target="_blank" rel="noopener">Nuncabola</a>, a faithful Java-based reimplementation of Neverball.',
+				'note' => 'You can also try <a href="https://uppgarn.com/nuncabola/" title="Nuncabola" target="_blank" rel="noopener">Nuncabola</a>, a faithful Java-based rewrite of Neverball.',
 			];
 		?>
 		<p>
