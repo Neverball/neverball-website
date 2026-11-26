@@ -187,11 +187,7 @@ body{
 	width: 100%;
 	max-width: 832px;
 	margin: 0 auto;
-	background-color: rgba(25, 25, 25, 0.5);
 	text-align: center;
-	border-top-left-radius: 30px;
-	border-top-right-radius: 30px;
-	padding: 0 32px;
 	box-sizing: border-box;
 }
 

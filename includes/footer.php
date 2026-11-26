@@ -1,8 +1,9 @@
 		<footer id="footer">
-			<div>
-				<a href="http://www.libsdl.org/"><img src="/images/sdl_button.png" width="62px" height="31px" alt="Simple DirectMedia Layer"></a>
-				<a href="http://www.opengl.org/"><img src="/images/ogl_sm.png" width="60px" height="31px" alt="OpenGL"></a>
-				<a href="http://icculus.org/"><img src="/images/icculus-org.png" width="88px" height="31px" alt="icculus.org"></a>
+			<div class="text-xs text-muted p-4">
+				Neverball is free software released under GPLv2 or a later version at your option.<br>
+				You have the freedom to run, study, modify, and distribute Neverball and its modified versions.
+				<br>
+				&copy;&nbsp;<?= date('Y') ?>&nbsp;Neverball authors
 			</div>
 		</footer>
 		<script type="module" src="/js/bg-init.js"></script>
