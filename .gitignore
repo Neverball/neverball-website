@@ -1,4 +1,6 @@
 /cache/*.php
+/cache/github_releases.json
+/cache/github_releases.lock
 /docker-compose.yml
 /docker
 /vendor
